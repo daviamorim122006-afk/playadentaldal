@@ -1,0 +1,5 @@
+{
+  "name": "Playa Dental",
+  "description": "High-quality patient care and modern dentistry in Dallas.",
+  "requestFramePermissions": ["geolocation"]
+}
